@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MAGIC PIXEL - Hama Beads</title>
+
+    <link rel="stylesheet" href=".css">
+
+    <!-- AJUSTE DO BANNER -->
+    <style>
+        .area-banner {
+            width: 100% !important;
+            max-width: none !important;
+            margin: 20px auto 40px auto;
+            padding: 0;
+            overflow: visible;
+        }
+
+        .area-banner img {
+            display: block;
+            width: 100% !important;
+            max-width: none !important;
+            height: auto !important;
+            object-fit: contain !important;
+            object-position: center;
+            border-radius: 12px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>MAGIC PIXEL</h1>
+    <p>Hama Beads feitos à mão</p>
+</header>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<!-- BOTÃO FLUTUANTE DO CARRINHO -->
+<button class="btn-carrinho" onclick="abrirCarrinho()">
+    🛒 Carrinho
+    <span class="badge" id="badge-carrinho">0</span>
+</button>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="fecharCarrinho()"></div>
+
+<!-- JANELA LATERAL DO CARRINHO -->
+<aside class="modal-carrinho" id="modal-carrinho">
+
+    <h3>
+        🛒 Seu Carrinho
+        <button class="fechar" onclick="fecharCarrinho()">×</button>
+    </h3>
+
+    <ul id="lista-carrinho">
+        <li class="carrinho-vazio">Seu carrinho está vazio.</li>
+    </ul>
+
+    <div class="rodape">
+        <div class="total" id="total-carrinho">Total: R$ 0,00</div>
+
+        <div class="acoes">
+            <button class="limpar" onclick="limparCarrinho()">Limpar</button>
+            <button class="finalizar" onclick="finalizarCompra()">Comprar pelo WhatsApp</button>
+        </div>
+    </div>
+
+</aside>
+
+<main class="container">
+
+    <section class="titulo" id="produtos">
+        <h2>Nossos Produtos</h2>
+
+        <p>
+            Escolha sua peça favorita de Hama Beads.
+        </p>
+    </section>
+
+    <!-- PESQUISA DE PRODUTOS -->
+    <section class="area-pesquisa">
+
+        <input
+            type="search"
+            id="pesquisa-produtos"
+            placeholder="Buscar animes, desenhos animados, personagens..."
+            oninput="pesquisarProdutos()"
+            aria-label="Pesquisar produtos"
+        >
+
+        <button type="button" onclick="pesquisarProdutos()">
+            Pesquisar
+        </button>
+
+    </section>
+
+    <!-- BANNER AJUSTADO: SEM CORTAR AS LATERAIS -->
+    <section class="area-banner">
+        <img
+            src="banner.png"
+            alt="Banner da Pixel Arte"
+            onerror="this.style.display='none'"
+        >
+    </section>
+
+    <p id="nenhum-produto" class="nenhum-produto" style="display: none;">
+        Nenhum produto encontrado.
+    </p>
+
+    
+    <section class="galeria">
+
+        <!-- PRODUTO 01 -->
+        <div class="card">
+            <img src="imagem1.png" alt="Hama Beads - Pixel Art 01">
+
+            <div class="info">
+                <h3>HOMEM DE FERRO</h3>
+                <p> chaveiro grande
+                </p>
+                <div class="preco">R$ 15,00</div>
+
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('homem de ferro', 15.00); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+        <!-- PRODUTO 02 -->
+        <div class="card">
+            <img src="imagem2.png" alt="Hama Beads - Pixel Art 02">
+
+            <div class="info">
+                <h3>MICKEY</h3>
+                <p> chaveiro grande
+                </p>
+                <div class="preco">R$ 15,00</div>
+
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('homem arranha', 15.00); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+        <!-- PRODUTO 03 -->
+        <div class="card">
+            <img src="imagem3.png" alt="Hama Beads - Pixel Art 03">
+
+            <div class="info">
+                <h3>NARUTO</h3>
+                <p>chaveiro grande</p>
+                <div class="preco">R$ 15,00</div>
+
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('naruto', 15.00); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+        <!-- PRODUTO 04 -->
+        <div class="card">
+            <img src="imagem4.png" alt="Hama Beads - Pixel Art 04">
+
+            <div class="info">
+                <h3>ZENITSU</h3>
+                <p>chaveiro medio</p>
+                <div class="preco">R$ 12,00</div>
+
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('zenitsu', 12.00); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+        <!-- PRODUTO 05 -->
+        <div class="card">
+            <img src="imagem5.png" alt="Hama Beads - Pixel Art 05">
+
+            <div class="info">
+                <h3>MINIONS</h3>
+                <p>chaveiro medio</p>
+                <div class="preco">R$ 12,00</div>
+
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('minions', 12,00); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+        <!-- PRODUTO 06 -->
+        <div class="card">
+            <img src="imagem6.png" alt="Hama Beads - Pixel Art 06">
+
+            <div class="info">
+                <h3>STITCH</h3>
+                <p>chaveiro pequeno</p>
+                <div class="preco">R$ 9,50</div>
+
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('stich', 9,50); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+           <!-- PRODUTO 06 -->
+        <div class="card">
+            <img src="imagem7.png" alt="Hama Beads - Pixel Art 06">
+
+            <div class="info">
+                <h3>NORLAX</h3>
+                <p>chaveiro pequeno</p>
+                <div class="preco">R$ 9,50</div>
+
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('norlax', 9,50); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+           <!-- PRODUTO 06 -->
+        <div class="card">
+            <img src="imagem8.png" alt="Hama Beads - Pixel Art 06">
+
+            <div class="info">
+                <h3>PIKACHU</h3>
+                <p>chaveiro pequeno</p>
+                <div class="preco">R$ 9,50</div>
+
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('pikachu', 9,50); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+           <!-- PRODUTO 06 -->
+        <div class="card">
+            <img src="imagem9.png" alt="Hama Beads - Pixel Art 06">
+
+            <div class="info">
+                <h3>AXOLOTE</h3>
+                <p>chaveiro pequeno</p>
+                <div class="preco">R$ 9,50</div>
+
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('axolote', 9.50); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+       <!-- PRODUTO 06 -->
+        <div class="card">
+            <img src="imagem10.png" alt="Hama Beads - Pixel Art 06">
+
+            <div class="info">
+                <h3>MORANGOS</h3>
+                <p>brincos</p>
+                <div class="preco">R$ 10,00 </div>
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('morangos', 10.00); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+               <!-- PRODUTO 06 -->
+        <div class="card">
+            <img src="imagem11.png" alt="Hama Beads - Pixel Art 06">
+
+            <div class="info">
+                <h3>PATOS</h3>
+                <p>brincos</p>
+                <div class="preco">R$ 10,00 </div>
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('patos', 10.00); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+    
+            <!-- PRODUTO 06 -->
+        <div class="card">
+            <img src="imagem12.png" alt="Hama Beads - Pixel Art 06">
+
+            <div class="info">
+                <h3>ET</h3>
+                <p>chaveiros pequenos</p>
+                <div class="preco">R$ 9,50 </div>
+
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('conjunto de et', 9,50); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+           
+        
+           <!-- PRODUTO 06 -->
+        <div class="card">
+            <img src="imagem13.png" alt="Hama Beads - Pixel Art 06">
+
+            <div class="info">
+                <h3>BONNIE</h3>
+                <p>chaveiro pequeno</p>
+                <div class="preco">R$ 9,50 </div>
+                <a class="botao" href="#" onclick="adicionarAoCarrinho('bonnie e fredy', 9,50); return false;">
+                    Comprar
+                </a>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="sobre" id="sobre">
+
+        <h2>Sobre a PIXEL ARTE</h2>
+
+        <p>
+            Na Pixel Arte, transformamos pequenas miçangas em grandes criações! 💗
+
+            Produzimos peças artesanais com Hama Beads, feitas manualmente, pixel por pixel, com muito carinho e dedicação.
+
+            Nosso objetivo é transformar ideias, cores e criatividade em peças únicas, que expressem personalidade e espalhem alegria por onde passam.
+
+            Aqui, cada detalhe importa e cada criação tem um pouquinho de nós!
+        </p>
+        <p>.</p>
+
+        Cada peça é preparada manualmente para você. 💜
+
+    </section>
+
+    <section class="sobre" id="contato">
+
+        <h2>Contato</h2>
+
+        <p>
+            Entre em contato para consultar produtos,
+            preços e pedidos.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    MAGIC PIXEL
+    - Hama Beads artesanais
+</footer>
+
+<script src="script.js"></script>
+
+</body>

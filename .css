@@ -1,0 +1,1012 @@
+/* ========================================
+   FONTES
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+
+
+/* ========================================
+   RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #24152f;
+    background: #faf7fc;
+    min-height: 100vh;
+}
+
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+header {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 6%;
+    background: #ffffff;
+    border-bottom: 1px solid #e7dcef;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-family: 'Allura', cursive;
+    font-size: 58px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: #54256f;
+    line-height: 1;
+    margin: 0;
+    text-shadow: 0 2px 8px rgba(126, 72, 160, 0.18);
+    transition: 0.3s ease;
+}
+
+header h1:hover {
+    color: #6d358d;
+    transform: scale(1.03);
+}
+
+header p {
+    display: none;
+}
+
+
+/* ========================================
+   MENU
+======================================== */
+
+nav {
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    background: #4b2363;
+    border-bottom: 1px solid #6d3c89;
+    box-shadow: 0 3px 15px rgba(76, 37, 100, 0.18);
+    z-index: 999;
+}
+
+nav a {
+    font-family: 'Montserrat', sans-serif;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e5c9f5;
+    text-shadow: 0 0 10px rgba(225, 194, 242, 0.7);
+}
+
+
+/* ========================================
+   ESPAÇO DO MENU
+======================================== */
+
+main {
+    padding-top: 55px;
+}
+
+
+/* ========================================
+   TÍTULO PRINCIPAL
+======================================== */
+
+.titulo {
+    text-align: center;
+    padding: 70px 20px 45px;
+    background: linear-gradient(180deg, #ffffff 0%, #faf5fd 100%);
+}
+
+.titulo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #5b2877;
+    margin-bottom: 12px;
+}
+
+.titulo p {
+    font-family: 'Montserrat', sans-serif;
+    color: #7e6a88;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+
+/* ========================================
+   GALERIA
+======================================== */
+
+.galeria {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 25px 70px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    background: transparent;
+}
+
+
+/* ========================================
+   CARD
+======================================== */
+
+.card {
+    position: relative;
+    background: #ffffff;
+    overflow: hidden;
+    border: 1px solid #e7dcef;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(76, 37, 100, 0.08);
+    transition: 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(76, 37, 100, 0.18);
+    border-color: #d9c4e2;
+}
+
+
+/* ========================================
+   IMAGEM DO PRODUTO
+======================================== */
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+    filter: brightness(0.95) saturate(1.05);
+}
+
+
+/* ========================================
+   INFORMAÇÕES DO PRODUTO
+======================================== */
+
+.info {
+    position: static;
+    width: 100%;
+    padding: 20px 18px 22px;
+    text-align: center;
+    color: #24152f;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.info h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #4b2363;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    text-shadow: none;
+}
+
+.info p {
+    font-family: 'Montserrat', sans-serif;
+    color: #7e6a88;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+    margin-bottom: 14px;
+    flex: 1;
+}
+
+.preco {
+    font-family: 'Montserrat', sans-serif;
+    color: #5b2877;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+    text-shadow: none;
+}
+
+
+/* ========================================
+   BOTÃO
+======================================== */
+
+.botao {
+    display: inline-block;
+    width: 100%;
+    padding: 11px 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #ffffff;
+    border: 1px solid #4b2363;
+    background: #4b2363;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-align: center;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+.botao:hover {
+    color: #ffffff;
+    background: #25D366;
+    border-color: #25D366;
+    box-shadow: 0 5px 18px rgba(37, 211, 102, 0.35);
+}
+
+
+/* ========================================
+   SOBRE
+======================================== */
+
+.sobre {
+    width: 100%;
+    padding: 90px 20%;
+    margin-top: 0;
+    text-align: center;
+    background: linear-gradient(135deg, #f7f0fa, #eee1f4);
+    border: none;
+    border-radius: 0;
+    box-shadow: inset 0 1px 0 #ffffff;
+}
+
+.sobre h2 {
+    font-family: 'Playfair Display', serif;
+    color: #5a2876;
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    max-width: 700px;
+    margin: auto;
+    font-family: 'Montserrat', sans-serif;
+    color: #705d7b;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   CONTATO
+======================================== */
+
+#contato {
+    background: linear-gradient(135deg, #ffffff, #f5ecf8);
+}
+
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+footer {
+    background: linear-gradient(90deg, #291235, #48205d, #351547);
+    color: #eadcf0;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 0;
+    border: none;
+    box-shadow: 0 -5px 20px rgba(64, 28, 82, 0.2);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+/* ========================================
+   CARRINHO - BOTÃO FLUTUANTE
+======================================== */
+
+.btn-carrinho {
+    position: fixed;
+    top: 105px;
+    right: 25px;
+    background: #4b2363;
+    color: #ffffff;
+    border: 1px solid #6d3c89;
+    padding: 12px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    z-index: 1000;
+    box-shadow: 0 5px 20px rgba(76, 37, 100, 0.35);
+    transition: 0.3s ease;
+}
+
+.btn-carrinho:hover {
+    background: #6d358d;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(76, 37, 100, 0.45);
+}
+
+.btn-carrinho .badge {
+    background: #e5c9f5;
+    color: #4b2363;
+    border-radius: 50%;
+    padding: 2px 9px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-left: 6px;
+}
+
+
+/* ========================================
+   CARRINHO - OVERLAY
+======================================== */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(41, 18, 53, 0.45);
+    z-index: 1000;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.overlay.ativo {
+    display: block;
+    opacity: 1;
+}
+
+
+/* ========================================
+   CARRINHO - JANELA LATERAL
+======================================== */
+
+.modal-carrinho {
+    position: fixed;
+    top: 0;
+    right: -420px;
+    width: 380px;
+    max-width: 92vw;
+    height: 100vh;
+    background: #ffffff;
+    box-shadow: -8px 0 30px rgba(64, 28, 82, 0.25);
+    z-index: 1001;
+    transition: right 0.35s ease;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.modal-carrinho.aberto {
+    right: 0;
+}
+
+.modal-carrinho h3 {
+    font-family: 'Playfair Display', serif;
+    color: #5b2877;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 0 20px 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e7dcef;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-carrinho .fechar {
+    background: transparent;
+    border: none;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    color: #7e6a88;
+    transition: 0.2s;
+}
+
+.modal-carrinho .fechar:hover {
+    color: #4b2363;
+}
+
+
+/* ========================================
+   CARRINHO - LISTA DE ITENS
+======================================== */
+
+.modal-carrinho ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.modal-carrinho li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0e8f5;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: #4a3b55;
+}
+
+.modal-carrinho li strong {
+    color: #5b2877;
+    font-weight: 600;
+}
+
+.modal-carrinho .remover {
+    background: transparent;
+    color: #b03a5b;
+    border: none;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-left: 10px;
+    transition: 0.2s;
+}
+
+.modal-carrinho .remover:hover {
+    color: #7a1f38;
+    text-decoration: underline;
+}
+
+.carrinho-vazio {
+    font-family: 'Montserrat', sans-serif;
+    font-style: italic;
+    opacity: 0.6;
+    text-align: center;
+    padding: 30px 0;
+    color: #7e6a88;
+}
+
+
+/* ========================================
+   CARRINHO - RODAPÉ
+======================================== */
+
+.modal-carrinho .rodape {
+    border-top: 1px solid #e7dcef;
+    padding-top: 18px;
+    margin-top: 10px;
+}
+
+.modal-carrinho .total {
+    font-family: 'Montserrat', sans-serif;
+    color: #4b2363;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    text-align: right;
+}
+
+.modal-carrinho .acoes {
+    display: flex;
+    gap: 10px;
+}
+
+.modal-carrinho .acoes button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.modal-carrinho .limpar {
+    background: #eee5f2;
+    color: #4b2363;
+    border: 1px solid #d9c4e2;
+}
+
+.modal-carrinho .limpar:hover {
+    background: #d9c4e2;
+}
+
+.modal-carrinho .finalizar {
+    background: #25D366;
+    color: #ffffff;
+    border: 1px solid #25D366;
+}
+
+.modal-carrinho .finalizar:hover {
+    background: #1ebe5a;
+    border-color: #1ebe5a;
+    box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 0 30px;
+        height: 90px;
+    }
+
+    header h1 {
+        font-size: 52px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 35px 20px 60px;
+        gap: 20px;
+    }
+
+    .card img {
+        height: 190px;
+    }
+
+    .sobre {
+        padding: 70px 10%;
+    }
+
+    .btn-carrinho {
+        top: 100px;
+        right: 15px;
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+}
+
+
+/* ========================================
+   CELULAR
+======================================== */
+
+@media (max-width: 650px) {
+
+    header {
+        height: 75px;
+        justify-content: center;
+        padding: 0 15px;
+    }
+
+    header h1 {
+        font-size: 45px;
+        letter-spacing: 0;
+    }
+
+    nav {
+        position: static;
+        height: auto;
+        min-height: 55px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px 10px;
+        background: #4b2363;
+    }
+
+    nav a {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    main {
+        padding-top: 0;
+    }
+
+    .titulo {
+        padding: 50px 20px 35px;
+    }
+
+    .titulo h2 {
+        font-size: 30px;
+    }
+
+    .titulo p {
+        font-size: 13px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px 15px 50px;
+        gap: 14px;
+    }
+
+    .card img {
+        height: 150px;
+    }
+
+    .info {
+        padding: 15px 12px 16px;
+    }
+
+    .info h3 {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .info p {
+        font-size: 11px;
+        margin-bottom: 10px;
+    }
+
+    .preco {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .botao {
+        padding: 9px 12px;
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .sobre {
+        padding: 60px 25px;
+    }
+
+    .sobre h2 {
+        font-size: 27px;
+    }
+
+    .sobre p {
+        font-size: 14px;
+    }
+
+    .btn-carrinho {
+        top: auto;
+        bottom: 20px;
+        right: 20px;
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+    .modal-carrinho {
+        width: 100vw;
+        max-width: 100vw;
+        padding: 20px;
+    }
+}
+
+
+/* ========================================
+   CELULAR PEQUENO
+======================================== */
+
+@media (max-width: 400px) {
+
+    header {
+        height: 70px;
+    }
+
+    header h1 {
+        font-size: 40px;
+        letter-spacing: 0;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 9px;
+    }
+
+    .titulo h2 {
+        font-size: 26px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 25px 10px 45px;
+    }
+
+    .card img {
+        height: 120px;
+    }
+
+    .info {
+        padding: 12px 10px 14px;
+    }
+
+    .info h3 {
+        font-size: 12px;
+    }
+
+    .info p {
+        font-size: 10px;
+    }
+
+    .preco {
+        font-size: 13px;
+    }
+
+    .botao {
+        padding: 8px 10px;
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .modal-carrinho h3 {
+        font-size: 19px;
+    }
+}
+
+/* ========================================
+   PESQUISA DE PRODUTOS
+======================================== */
+
+.area-pesquisa {
+    display: flex;
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    min-height: 54px;
+    margin: 22px auto 18px;
+    gap: 0;
+    overflow: hidden;
+    border: 2px solid #d9c4e2;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.area-pesquisa input {
+    display: block;
+    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
+    padding: 14px 18px;
+    border: 0;
+    outline: none;
+    background: #ffffff;
+    color: #24152f;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+}
+
+.area-pesquisa input::placeholder {
+    color: #9b91a1;
+}
+
+.area-pesquisa input:focus {
+    box-shadow: inset 0 0 0 1px #6d358d;
+}
+
+.area-pesquisa button {
+    flex: 0 0 auto;
+    padding: 0 25px;
+    border: 0;
+    border-left: 1px solid #d9c4e2;
+    border-radius: 0;
+    background: #4b2363;
+    color: #ffffff;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.area-pesquisa button:hover {
+    background: #6d358d;
+}
+
+/* ========================================
+   BANNER HORIZONTAL
+======================================== */
+
+.area-banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(100% - 40px);
+    max-width: 1100px;
+    aspect-ratio: 16 / 5;
+    max-height: 250px;
+    min-height: 100px;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: linear-gradient(120deg, #eee5f2, #faf7fc);
+    box-shadow: 0 5px 18px rgba(76, 37, 100, 0.10);
+}
+
+.area-banner::before {
+    content: "Coloque sua imagem como banner.png";
+    color: #7e6a88;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    text-align: center;
+}
+
+.area-banner img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.nenhum-produto {
+    padding: 20px;
+    text-align: center;
+    color: #7e6a88;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+/* Evita que o carrinho escondido aumente a largura da página. */
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.container,
+.galeria,
+.card {
+    min-width: 0;
+}
+
+.galeria {
+    width: 100%;
+}
+
+.card {
+    min-width: 0;
+}
+
+.card img {
+    max-width: 100%;
+}
+
+.info,
+.info h3,
+.info p {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Carrinho fechado fica totalmente fora da tela; abre apenas ao tocar no botão. */
+.modal-carrinho {
+    right: 0;
+    transform: translateX(105%);
+    transition: transform 0.35s ease;
+    visibility: hidden;
+}
+
+.modal-carrinho.aberto {
+    right: 0;
+    transform: translateX(0);
+    visibility: visible;
+}
+
+.overlay {
+    display: none;
+}
+
+.overlay.ativo {
+    display: block;
+}
+
+/* ========================================
+   AJUSTES PARA CELULAR
+======================================== */
+
+@media (max-width: 650px) {
+    .area-pesquisa {
+        width: calc(100% - 30px);
+        min-height: 48px;
+        margin: 18px auto 14px;
+        border-radius: 9px;
+    }
+
+    .area-pesquisa input {
+        padding: 11px 12px;
+        font-size: 13px;
+    }
+
+    .area-pesquisa button {
+        padding: 0 15px;
+        font-size: 10px;
+        letter-spacing: 0.5px;
+    }
+
+    .area-banner {
+        width: calc(100% - 30px);
+        aspect-ratio: 16 / 5;
+        min-height: 85px;
+        max-height: 150px;
+        margin-bottom: 14px;
+        border-radius: 9px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .modal-carrinho {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 360px) {
+    .area-pesquisa button {
+        padding: 0 10px;
+        font-size: 9px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
